@@ -148,7 +148,7 @@ Final-year academic project.
 
 - 🎓 B.Tech in Computer Science and Engineering, SKUCET
 - 💻 Full Stack Developer training, TAP Academy <!-- UPDATE: confirm or remove -->
-- 📜 <!-- UPDATE: Java certification (if any) -->
+- 📜 <!-- UPDATE: Java certification (if any) --> Udemy
 - 📜 <!-- UPDATE: SQL certification (if any) -->
 - 📜 <!-- UPDATE: Spring Boot certification (if any) -->
 
